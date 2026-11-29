@@ -1,11 +1,11 @@
 ---
-title: "Recent Progress in Physics-Informed Neural Networks for Self-Similar Blow-Up Solutions"
+title: "Recent progress in physics-informed neural networks for self-similar blow-up solutions"
 collection: talks
 category: invite
 type: "Talk"
 permalink: /talks/2024-10-08-Blowups-PINNs
 excerpt: 'Talking about recently-developed advanced PINNs techniques that enables the discovery of self-similar blow-up solutions to various fluid equations with high precision.'
-venue: "Department of Mathematics, University of Minnesota Twin Cities"
+venue: "PDE Mathematics Seminar, University of Minnesota Twin Cities"
 date: 2024-10-08
 location: "Minneapolis, MN"
 ---

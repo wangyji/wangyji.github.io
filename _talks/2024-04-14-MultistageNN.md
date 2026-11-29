@@ -5,7 +5,7 @@ category: invite
 type: "Talk"
 permalink: /talks/2024-04-14-MultistageNN
 excerpt: 'Presenting the publication of Multistage Neural Networks and its application on discovering self-similar blow-up solutions to various fluid equations.'
-venue: "FRG conference of PDEs of incompressible fluid flows, computer assisted proofs and neural networks"
+venue: "FRG Conference on PDEs of Incompressible Fluid Flows, Computer-Assisted Proofs, and Neural Networks"
 date: 2024-04-14
 location: "Minneapolis, MN"
 ---

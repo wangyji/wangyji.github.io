@@ -66,6 +66,10 @@
   }
 }
 
+.archive__item[id] {
+  scroll-margin-top: calc(#{$masthead-height} + 1rem);
+}
+
 .archive__item-teaser {
   border-radius: $border-radius;
   overflow: hidden;

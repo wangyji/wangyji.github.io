@@ -79,6 +79,8 @@ publication_category:
     title: 'Books'
   manuscripts:
     title: 'Under Review'
+  preprints:
+    title: 'Preprints'
   papers:
     title: 'Journal Articles'    
   conferences:

@@ -31,7 +31,11 @@ A list of all the posts and pages found on the site. For you robots out there is
 {% endunless %}
 {% for post in collection.docs %}
   {% unless collection.output == false or collection.label == "posts" %}
-  {% include archive-single.html %}
+    {% if collection.label == "talks" %}
+      {% include archive-single-talk.html %}
+    {% else %}
+      {% include archive-single.html %}
+    {% endif %}
   {% endunless %}
 {% endfor %}
 {% endfor %}

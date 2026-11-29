@@ -2,6 +2,24 @@
 permalink: /terms/
 title: "Research projects"
 modified: 2025-09-01
+related_publications:
+  fragmentation:
+    - /publication/2017-03-01-Sheet-thickness-and-velocity-profiles
+    - /publication/2018-01-01-Nonisolated-drop-impact
+    - /publication/2018-05-18-Universal-rim-thickness
+    - /publication/2018-08-01-Droplet-sizes-and-speeds
+    - /publication/2021-03-01-Growth-and-breakup-ligaments
+    - /publication/2022-03-01-Mass-momentum-energy-partition
+    - /publication/2023-06-01-Non-Galilean-Taylor-Culick-law
+  ice_shelves:
+    - /publication/2024-10-01-Stability-of-basal-crevasses
+    - /publication/2024-08-21-Deep-learning-ice-shelves
+    - /publication/2024-07-30-DIFFICE_jax
+  singularities:
+    - /publication/2023-06-16-Self-similar-blowups
+    - /publication/2024-05-04-multistage-neural-network
+    - /publication/2025-09-17-discovery-of-unstable-singularities
+    - /publication/2025-11-28-resolving-sharp-gradients
 ---
 
 
@@ -15,7 +33,7 @@ Through this work, I discovered two universal physical laws governing fragmentat
 
 **Achievement**: 6 first-author papers in *Journal of Fluid Mechanics* and 1 first-author paper in *Physical Review Letters*
 
-Relevant publications: [[1](https://wangyji.github.io/publication/2017-03-01-Sheet-thickness-and-velocity-profiles), 2, 3, 4, 5, 6, 7]
+{% include related-publications.html urls=page.related_publications.fragmentation %}
 
 <br>
 
@@ -30,7 +48,7 @@ My research revealed that ice rheology is far more complex than previously thoug
 
 **Achievement**: Two papers publised as first and corresponding author in *Science* and *Journal of Open Source Software*
 
-Relevant publications: [10, 11, 12]
+{% include related-publications.html urls=page.related_publications.ice_shelves %}
 
 <br>
 
@@ -44,5 +62,5 @@ This framework led to the first systematic discovery of new families of unstable
 
 **Achievement**: Two first-author papers publised in *Physical Review Letters* and *Journal of Computational Physics*. Another two first-author papers are under review and available on Arxiv
 
-Relevant publications: [8, 9, 13, 14]
+{% include related-publications.html urls=page.related_publications.singularities %}
 
