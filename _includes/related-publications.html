@@ -3,8 +3,7 @@
   {%- for url in include.urls -%}
     {%- assign publication = site.publications | where: 'url', url | first -%}
     {%- if publication -%}
-      {%- assign entry_anchor = publication.url | split: '/' | last | slugify -%}
-      <li><a href="{{ '/publications/' | relative_url }}#{{ entry_anchor }}">{{ publication.citation }}</a></li>
+      <li><a href="{{ publication.url | relative_url | escape }}">{{ publication.citation }}</a></li>
     {%- endif -%}
   {%- endfor -%}
 </ul>
